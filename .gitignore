@@ -1,0 +1,11 @@
+# Simulation build artifacts & waveforms
+skream_sim
+*.vcd
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
